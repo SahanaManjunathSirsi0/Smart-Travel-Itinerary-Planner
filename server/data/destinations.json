@@ -1,0 +1,208 @@
+{
+  "destinations": [
+    {
+      "id": "goa",
+      "name": "Goa",
+      "state": "Goa",
+      "description": "India's beach paradise with golden sands, vibrant nightlife, and Portuguese heritage.",
+      "image_keyword": "goa beach",
+      "travel_base_cost": { "budget": 1500, "mid": 3000, "premium": 6000 },
+      "stay_per_night": { "budget": 800, "mid": 2500, "premium": 7000 },
+      "food_per_day": { "budget": 400, "mid": 800, "premium": 1800 },
+      "places": [
+        { "id": "goa_baga", "name": "Baga Beach", "type": "beach", "interest_tags": ["beach", "adventure", "food"], "cost_level": "budget", "duration_hrs": 3, "time_slot": "morning", "description": "Famous beach with water sports, shacks, and vibrant atmosphere.", "cost_estimate": 200 },
+        { "id": "goa_calangute", "name": "Calangute Beach", "type": "beach", "interest_tags": ["beach", "relaxation"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "The 'Queen of Beaches' — Goa's most popular stretch.", "cost_estimate": 0 },
+        { "id": "goa_fort_aguada", "name": "Fort Aguada", "type": "fort", "interest_tags": ["culture", "adventure"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "17th-century Portuguese fort with a lighthouse and panoramic sea views.", "cost_estimate": 50 },
+        { "id": "goa_basilica", "name": "Basilica of Bom Jesus", "type": "heritage", "interest_tags": ["culture", "religion"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "morning", "description": "UNESCO World Heritage Site housing the remains of St. Francis Xavier.", "cost_estimate": 0 },
+        { "id": "goa_se_cathedral", "name": "Sé Cathedral", "type": "heritage", "interest_tags": ["culture"], "cost_level": "budget", "duration_hrs": 1, "time_slot": "morning", "description": "One of the largest churches in Asia, built by the Portuguese.", "cost_estimate": 0 },
+        { "id": "goa_dudhsagar", "name": "Dudhsagar Falls", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "mid", "duration_hrs": 4, "time_slot": "morning", "description": "Spectacular four-tiered waterfall on the Goa-Karnataka border.", "cost_estimate": 800 },
+        { "id": "goa_spice_plantation", "name": "Sahakari Spice Farm", "type": "nature", "interest_tags": ["nature", "culture", "food"], "cost_level": "mid", "duration_hrs": 2, "time_slot": "afternoon", "description": "Guided spice plantation tour with traditional Goan lunch.", "cost_estimate": 600 },
+        { "id": "goa_anjuna", "name": "Anjuna Flea Market", "type": "shopping", "interest_tags": ["shopping", "culture"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Iconic Wednesday flea market with handicrafts, clothing, and souvenirs.", "cost_estimate": 300 },
+        { "id": "goa_curlies", "name": "Curlies Beach Shack", "type": "restaurant", "interest_tags": ["food", "beach"], "cost_level": "mid", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Legendary beach shack serving fresh seafood and Goan cuisine.", "cost_estimate": 500 },
+        { "id": "goa_thalassa", "name": "Thalassa Restaurant", "type": "restaurant", "interest_tags": ["food"], "cost_level": "premium", "duration_hrs": 2, "time_slot": "evening", "description": "Award-winning Greek-Goan restaurant with cliff-side sunset views.", "cost_estimate": 1200 },
+        { "id": "goa_panjim", "name": "Panjim Latin Quarter", "type": "heritage", "interest_tags": ["culture", "shopping", "food"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Colourful Portuguese-era neighbourhood with art galleries and cafes.", "cost_estimate": 100 },
+        { "id": "goa_vagator", "name": "Vagator Beach", "type": "beach", "interest_tags": ["beach", "nature"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "evening", "description": "Dramatic red-cliff beach known for stunning sunsets.", "cost_estimate": 0 }
+      ]
+    },
+    {
+      "id": "jaipur",
+      "name": "Jaipur",
+      "state": "Rajasthan",
+      "description": "The Pink City of India, famed for its majestic forts, palaces, and vibrant bazaars.",
+      "image_keyword": "jaipur palace",
+      "travel_base_cost": { "budget": 1200, "mid": 2500, "premium": 5000 },
+      "stay_per_night": { "budget": 600, "mid": 2000, "premium": 6000 },
+      "food_per_day": { "budget": 350, "mid": 700, "premium": 1500 },
+      "places": [
+        { "id": "jai_amber", "name": "Amber Fort", "type": "fort", "interest_tags": ["culture", "adventure"], "cost_level": "mid", "duration_hrs": 3, "time_slot": "morning", "description": "Magnificent hilltop fort with grand palaces, mirror halls, and elephant rides.", "cost_estimate": 550 },
+        { "id": "jai_hawa_mahal", "name": "Hawa Mahal", "type": "heritage", "interest_tags": ["culture"], "cost_level": "budget", "duration_hrs": 1, "time_slot": "morning", "description": "Iconic 'Palace of Winds' with 953 small windows for royal ladies.", "cost_estimate": 50 },
+        { "id": "jai_city_palace", "name": "City Palace", "type": "museum", "interest_tags": ["culture", "museum"], "cost_level": "mid", "duration_hrs": 2, "time_slot": "morning", "description": "Royal complex with museums showcasing Rajput art and artefacts.", "cost_estimate": 700 },
+        { "id": "jai_jantar", "name": "Jantar Mantar", "type": "museum", "interest_tags": ["culture", "museum"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "morning", "description": "UNESCO-listed 18th-century astronomical observatory.", "cost_estimate": 200 },
+        { "id": "jai_nahargarh", "name": "Nahargarh Fort", "type": "fort", "interest_tags": ["culture", "adventure"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Hilltop fort offering panoramic views of Jaipur city.", "cost_estimate": 200 },
+        { "id": "jai_jal_mahal", "name": "Jal Mahal", "type": "heritage", "interest_tags": ["culture", "nature"], "cost_level": "budget", "duration_hrs": 0.5, "time_slot": "afternoon", "description": "Floating palace in Man Sagar Lake — best viewed at sunset.", "cost_estimate": 0 },
+        { "id": "jai_johari", "name": "Johari Bazaar", "type": "shopping", "interest_tags": ["shopping", "culture"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Famous jewellery market with gemstones, bangles, and traditional Rajasthani crafts.", "cost_estimate": 500 },
+        { "id": "jai_lmb", "name": "LMB Restaurant", "type": "restaurant", "interest_tags": ["food"], "cost_level": "mid", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Legendary restaurant serving authentic Rajasthani dal-baati-churma since 1954.", "cost_estimate": 400 },
+        { "id": "jai_albert", "name": "Albert Hall Museum", "type": "museum", "interest_tags": ["museum", "culture"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "Oldest museum in Rajasthan with Egyptian mummy and royal artefacts.", "cost_estimate": 150 },
+        { "id": "jai_chokhi", "name": "Chokhi Dhani", "type": "restaurant", "interest_tags": ["food", "culture"], "cost_level": "mid", "duration_hrs": 3, "time_slot": "evening", "description": "Ethnic Rajasthani village resort with folk performances and traditional dinner.", "cost_estimate": 900 },
+        { "id": "jai_samode", "name": "Samode Bazaar", "type": "shopping", "interest_tags": ["shopping"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Artisan market with block-printed textiles and blue pottery.", "cost_estimate": 400 }
+      ]
+    },
+    {
+      "id": "munnar",
+      "name": "Munnar",
+      "state": "Kerala",
+      "description": "A scenic hill station blanketed with emerald tea plantations and misty mountains.",
+      "image_keyword": "munnar tea plantation",
+      "travel_base_cost": { "budget": 1000, "mid": 2000, "premium": 4000 },
+      "stay_per_night": { "budget": 700, "mid": 1800, "premium": 5000 },
+      "food_per_day": { "budget": 300, "mid": 600, "premium": 1200 },
+      "places": [
+        { "id": "mun_top_station", "name": "Top Station", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "budget", "duration_hrs": 3, "time_slot": "morning", "description": "Highest point in Munnar with stunning views of the Western Ghats.", "cost_estimate": 100 },
+        { "id": "mun_eravikulam", "name": "Eravikulam National Park", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "mid", "duration_hrs": 3, "time_slot": "morning", "description": "Home to the endangered Nilgiri Tahr with rolling grasslands.", "cost_estimate": 500 },
+        { "id": "mun_tea_museum", "name": "Tea Museum", "type": "museum", "interest_tags": ["museum", "culture"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "morning", "description": "Learn about the history and process of Munnar's world-famous tea.", "cost_estimate": 75 },
+        { "id": "mun_mattupetty", "name": "Mattupetty Dam", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Scenic reservoir with boating and shola forest backdrop.", "cost_estimate": 200 },
+        { "id": "mun_echo_point", "name": "Echo Point", "type": "nature", "interest_tags": ["nature"], "cost_level": "budget", "duration_hrs": 1, "time_slot": "afternoon", "description": "Natural lake surrounded by hills famous for its echo phenomenon.", "cost_estimate": 50 },
+        { "id": "mun_spice_garden", "name": "Spice Garden", "type": "nature", "interest_tags": ["nature", "food"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Explore cardamom, pepper and clove plantations with tastings.", "cost_estimate": 150 },
+        { "id": "mun_saravana", "name": "Saravana Bhavan", "type": "restaurant", "interest_tags": ["food"], "cost_level": "budget", "duration_hrs": 1, "time_slot": "afternoon", "description": "Popular South Indian restaurant with Kerala sadya and fresh juices.", "cost_estimate": 250 },
+        { "id": "mun_rajamala", "name": "Rajamala Wildlife Sanctuary", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "mid", "duration_hrs": 3, "time_slot": "morning", "description": "Trek through rolling hills to spot rare mountain goats.", "cost_estimate": 400 },
+        { "id": "mun_attukal", "name": "Attukal Waterfalls", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Picturesque waterfall nestled in tea estate surroundings.", "cost_estimate": 50 }
+      ]
+    },
+    {
+      "id": "varanasi",
+      "name": "Varanasi",
+      "state": "Uttar Pradesh",
+      "description": "The spiritual capital of India on the sacred Ganges, famous for its ghats and temples.",
+      "image_keyword": "varanasi ghat",
+      "travel_base_cost": { "budget": 1200, "mid": 2500, "premium": 5500 },
+      "stay_per_night": { "budget": 500, "mid": 1500, "premium": 4000 },
+      "food_per_day": { "budget": 300, "mid": 600, "premium": 1200 },
+      "places": [
+        { "id": "var_ganga_aarti", "name": "Ganga Aarti at Dashashwamedh Ghat", "type": "heritage", "interest_tags": ["culture", "religion"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "evening", "description": "Mesmerizing fire ritual on the banks of the Ganga every evening.", "cost_estimate": 0 },
+        { "id": "var_boat_ride", "name": "Sunrise Boat Ride on Ganges", "type": "adventure", "interest_tags": ["culture", "adventure", "nature"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "Magical early morning boat ride past ancient ghats in golden light.", "cost_estimate": 300 },
+        { "id": "var_kashi_vishwanath", "name": "Kashi Vishwanath Temple", "type": "heritage", "interest_tags": ["culture", "religion"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "One of the 12 Jyotirlingas, the holiest Shiva temple in India.", "cost_estimate": 0 },
+        { "id": "var_sarnath", "name": "Sarnath", "type": "museum", "interest_tags": ["museum", "culture", "religion"], "cost_level": "budget", "duration_hrs": 3, "time_slot": "morning", "description": "Where Buddha gave his first sermon — archaeological site with stupas and museum.", "cost_estimate": 250 },
+        { "id": "var_banaras_bhu", "name": "Bharat Mata Mandir", "type": "heritage", "interest_tags": ["culture"], "cost_level": "budget", "duration_hrs": 1, "time_slot": "afternoon", "description": "Unique temple dedicated to Mother India with a marble relief map.", "cost_estimate": 0 },
+        { "id": "var_vishwanath_gali", "name": "Vishwanath Gali Markets", "type": "shopping", "interest_tags": ["shopping", "culture"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Narrow lanes with Banarasi silk sarees, brass items, and sweets.", "cost_estimate": 600 },
+        { "id": "var_kashi_chat", "name": "Kashi Chaat Bhandar", "type": "restaurant", "interest_tags": ["food"], "cost_level": "budget", "duration_hrs": 1, "time_slot": "afternoon", "description": "Famous street food stall serving authentic Banarasi tamatar chaat.", "cost_estimate": 100 },
+        { "id": "var_assi_ghat", "name": "Assi Ghat", "type": "heritage", "interest_tags": ["culture", "relaxation"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "morning", "description": "Southernmost ghat popular for yoga, music, and morning rituals.", "cost_estimate": 0 }
+      ]
+    },
+    {
+      "id": "manali",
+      "name": "Manali",
+      "state": "Himachal Pradesh",
+      "description": "A high-altitude Himalayan resort town popular for skiing, trekking, and scenic beauty.",
+      "image_keyword": "manali mountains snow",
+      "travel_base_cost": { "budget": 2000, "mid": 3500, "premium": 7000 },
+      "stay_per_night": { "budget": 700, "mid": 2000, "premium": 5500 },
+      "food_per_day": { "budget": 350, "mid": 700, "premium": 1500 },
+      "places": [
+        { "id": "man_rohtang", "name": "Rohtang Pass", "type": "nature", "interest_tags": ["adventure", "nature"], "cost_level": "mid", "duration_hrs": 5, "time_slot": "morning", "description": "Legendary mountain pass at 3,978m with snow activities and dramatic scenery.", "cost_estimate": 1200 },
+        { "id": "man_solang", "name": "Solang Valley", "type": "adventure", "interest_tags": ["adventure", "nature"], "cost_level": "mid", "duration_hrs": 4, "time_slot": "morning", "description": "Paragliding, zorbing, and skiing with panoramic Himalayan views.", "cost_estimate": 1500 },
+        { "id": "man_hadimba", "name": "Hadimba Temple", "type": "heritage", "interest_tags": ["culture", "religion"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "morning", "description": "Ancient cedar wood temple dedicated to Hadimba Devi in a forest.", "cost_estimate": 0 },
+        { "id": "man_manu_temple", "name": "Manu Temple", "type": "heritage", "interest_tags": ["culture", "religion"], "cost_level": "budget", "duration_hrs": 1, "time_slot": "morning", "description": "Temple dedicated to the sage Manu in old Manali village.", "cost_estimate": 0 },
+        { "id": "man_old_manali", "name": "Old Manali Village", "type": "culture", "interest_tags": ["culture", "shopping", "food"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Quaint village with cafes, craft shops, and Tibetan culture.", "cost_estimate": 300 },
+        { "id": "man_vashisht", "name": "Vashisht Hot Springs", "type": "nature", "interest_tags": ["nature", "relaxation"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "afternoon", "description": "Natural sulphur hot springs for relaxation with mountain views.", "cost_estimate": 50 },
+        { "id": "man_johnson", "name": "Johnson's Cafe", "type": "restaurant", "interest_tags": ["food"], "cost_level": "mid", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Iconic riverside restaurant with wood-fired trout and apple pie.", "cost_estimate": 600 },
+        { "id": "man_mall_road", "name": "Mall Road Market", "type": "shopping", "interest_tags": ["shopping"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "evening", "description": "Main shopping street with woollen clothes, Kullu shawls, and local crafts.", "cost_estimate": 500 }
+      ]
+    },
+    {
+      "id": "ooty",
+      "name": "Ooty",
+      "state": "Tamil Nadu",
+      "description": "The 'Queen of Hill Stations', known for its tea gardens, colonial legacy, and cool climate.",
+      "image_keyword": "ooty tea gardens hills",
+      "travel_base_cost": { "budget": 900, "mid": 1800, "premium": 3500 },
+      "stay_per_night": { "budget": 600, "mid": 1600, "premium": 4500 },
+      "food_per_day": { "budget": 300, "mid": 600, "premium": 1200 },
+      "places": [
+        { "id": "oot_botanical", "name": "Government Botanical Garden", "type": "nature", "interest_tags": ["nature"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "143-acre garden with over 650 plant species and a fossilised tree trunk.", "cost_estimate": 30 },
+        { "id": "oot_toy_train", "name": "Nilgiri Mountain Railway", "type": "adventure", "interest_tags": ["adventure", "culture"], "cost_level": "budget", "duration_hrs": 3, "time_slot": "morning", "description": "UNESCO heritage toy train through tea gardens and tunnels.", "cost_estimate": 200 },
+        { "id": "oot_ooty_lake", "name": "Ooty Lake", "type": "nature", "interest_tags": ["nature", "relaxation"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Man-made lake with boating facilities and a horse racing track.", "cost_estimate": 150 },
+        { "id": "oot_doddabetta", "name": "Doddabetta Peak", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "Highest peak in the Nilgiris at 2637m with a telescope house.", "cost_estimate": 50 },
+        { "id": "oot_tea_factory", "name": "Tea Factory & Museum", "type": "museum", "interest_tags": ["museum", "nature"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Tour an active tea factory and taste fresh Nilgiri tea varieties.", "cost_estimate": 100 },
+        { "id": "oot_mudumalai", "name": "Mudumalai Wildlife Sanctuary", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "mid", "duration_hrs": 4, "time_slot": "morning", "description": "Wildlife safari to spot elephants, leopards, and sambar deer.", "cost_estimate": 700 },
+        { "id": "oot_savoy", "name": "Savoy Hotel Restaurant", "type": "restaurant", "interest_tags": ["food"], "cost_level": "premium", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Heritage hotel restaurant with English breakfast and Nilgiri cuisine.", "cost_estimate": 800 },
+        { "id": "oot_charing_cross", "name": "Charing Cross Market", "type": "shopping", "interest_tags": ["shopping"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Local market with homemade chocolates, essential oils, and Toda shawls.", "cost_estimate": 400 }
+      ]
+    },
+    {
+      "id": "mysore",
+      "name": "Mysore",
+      "state": "Karnataka",
+      "description": "The royal city of palaces, temples, sandalwood, and the grand Dasara festival.",
+      "image_keyword": "mysore palace india",
+      "travel_base_cost": { "budget": 800, "mid": 1800, "premium": 3500 },
+      "stay_per_night": { "budget": 500, "mid": 1500, "premium": 4000 },
+      "food_per_day": { "budget": 300, "mid": 600, "premium": 1200 },
+      "places": [
+        { "id": "mys_palace", "name": "Mysore Palace", "type": "heritage", "interest_tags": ["culture", "museum"], "cost_level": "budget", "duration_hrs": 2.5, "time_slot": "morning", "description": "One of India's most visited monuments — an opulent Indo-Saracenic royal palace.", "cost_estimate": 200 },
+        { "id": "mys_chamundi", "name": "Chamundeshwari Temple", "type": "heritage", "interest_tags": ["culture", "religion", "adventure"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "Hilltop temple at 1000 steps with city views and sacred energy.", "cost_estimate": 0 },
+        { "id": "mys_brindavan", "name": "Brindavan Gardens", "type": "nature", "interest_tags": ["nature", "relaxation"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "evening", "description": "Terraced gardens with musical fountains lit up at night.", "cost_estimate": 80 },
+        { "id": "mys_rail_museum", "name": "Rail Museum", "type": "museum", "interest_tags": ["museum"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Vintage locomotive collection and a working miniature train.", "cost_estimate": 40 },
+        { "id": "mys_devaraja", "name": "Devaraja Market", "type": "shopping", "interest_tags": ["shopping", "culture", "food"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "130-year-old market with flowers, spices, incense, and jasmine garlands.", "cost_estimate": 300 },
+        { "id": "mys_vinayaka", "name": "Vinayaka Mylari Dosa", "type": "restaurant", "interest_tags": ["food"], "cost_level": "budget", "duration_hrs": 1, "time_slot": "morning", "description": "Iconic 70-year-old dosa restaurant — a Mysore breakfast institution.", "cost_estimate": 100 },
+        { "id": "mys_zoo", "name": "Mysore Zoo", "type": "nature", "interest_tags": ["nature", "adventure"], "cost_level": "budget", "duration_hrs": 3, "time_slot": "morning", "description": "One of the oldest and best-maintained zoos in India.", "cost_estimate": 100 }
+      ]
+    },
+    {
+      "id": "agra",
+      "name": "Agra",
+      "state": "Uttar Pradesh",
+      "description": "Home of the iconic Taj Mahal, a timeless monument to love and Mughal grandeur.",
+      "image_keyword": "taj mahal agra",
+      "travel_base_cost": { "budget": 1200, "mid": 2500, "premium": 5000 },
+      "stay_per_night": { "budget": 600, "mid": 2000, "premium": 5500 },
+      "food_per_day": { "budget": 350, "mid": 700, "premium": 1500 },
+      "places": [
+        { "id": "agr_taj", "name": "Taj Mahal", "type": "heritage", "interest_tags": ["culture", "museum"], "cost_level": "mid", "duration_hrs": 3, "time_slot": "morning", "description": "UNESCO World Heritage — a marble mausoleum considered the jewel of Muslim art.", "cost_estimate": 1300 },
+        { "id": "agr_agra_fort", "name": "Agra Fort", "type": "fort", "interest_tags": ["culture", "adventure"], "cost_level": "mid", "duration_hrs": 2.5, "time_slot": "morning", "description": "Massive 16th-century Mughal fort with palaces and a view of the Taj.", "cost_estimate": 650 },
+        { "id": "agr_fatehpur", "name": "Fatehpur Sikri", "type": "heritage", "interest_tags": ["culture"], "cost_level": "mid", "duration_hrs": 3, "time_slot": "morning", "description": "Akbar's abandoned Mughal capital — a ghost city frozen in time.", "cost_estimate": 650 },
+        { "id": "agr_mehtab", "name": "Mehtab Bagh", "type": "nature", "interest_tags": ["nature", "culture"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "evening", "description": "Moonlit garden across the Yamuna with the best sunset views of the Taj.", "cost_estimate": 300 },
+        { "id": "agr_itmad", "name": "Itmad-ud-Daulah Tomb", "type": "heritage", "interest_tags": ["culture", "museum"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Called the 'Baby Taj' — delicate marble inlay work centuries before the Taj Mahal.", "cost_estimate": 310 },
+        { "id": "agr_kinari", "name": "Kinari Bazaar", "type": "shopping", "interest_tags": ["shopping", "culture"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Ancient market for marble inlay crafts, leather goods, and embroidered textiles.", "cost_estimate": 500 },
+        { "id": "agr_pracheen", "name": "Pracheen Kala Kendra", "type": "restaurant", "interest_tags": ["food"], "cost_level": "mid", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Traditional Mughlai restaurant with authentic biryani and kebabs.", "cost_estimate": 500 }
+      ]
+    },
+    {
+      "id": "kerala_backwaters",
+      "name": "Alleppey (Alappuzha)",
+      "state": "Kerala",
+      "description": "The 'Venice of the East' — famous for its houseboat cruises through peaceful backwaters.",
+      "image_keyword": "alleppey backwaters houseboat kerala",
+      "travel_base_cost": { "budget": 1000, "mid": 2000, "premium": 4000 },
+      "stay_per_night": { "budget": 800, "mid": 3000, "premium": 8000 },
+      "food_per_day": { "budget": 350, "mid": 800, "premium": 1800 },
+      "places": [
+        { "id": "all_houseboat", "name": "Houseboat Cruise", "type": "nature", "interest_tags": ["nature", "relaxation", "food"], "cost_level": "premium", "duration_hrs": 8, "time_slot": "morning", "description": "Overnight or day cruise on a traditional Kerala kettuvallam through the backwaters.", "cost_estimate": 6000 },
+        { "id": "all_beach", "name": "Alleppey Beach", "type": "beach", "interest_tags": ["beach", "relaxation"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "Serene beach with the historic 1762 Alleppey Pier lighthouse.", "cost_estimate": 0 },
+        { "id": "all_canoe", "name": "Punnamada Lake Canoe Tour", "type": "adventure", "interest_tags": ["adventure", "nature"], "cost_level": "mid", "duration_hrs": 2, "time_slot": "afternoon", "description": "Canoe through narrow canals passing villages and coconut groves.", "cost_estimate": 800 },
+        { "id": "all_krishnapuram", "name": "Krishnapuram Palace", "type": "museum", "interest_tags": ["museum", "culture"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Kerala-style palace with mural paintings and a large gajendra moksham painting.", "cost_estimate": 30 },
+        { "id": "all_seafood", "name": "Thaff Restaurant", "type": "restaurant", "interest_tags": ["food", "culture"], "cost_level": "mid", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Kerala seafood specialities including karimeen pollichathu and toddy.", "cost_estimate": 600 },
+        { "id": "all_coir", "name": "Coir Village", "type": "culture", "interest_tags": ["culture", "shopping"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "Watch traditional coir mat weaving and buy handloom souvenirs.", "cost_estimate": 300 }
+      ]
+    },
+    {
+      "id": "rishikesh",
+      "name": "Rishikesh",
+      "state": "Uttarakhand",
+      "description": "The yoga capital of the world, set on the Ganges at the foothills of the Himalayas.",
+      "image_keyword": "rishikesh ganges yoga",
+      "travel_base_cost": { "budget": 1200, "mid": 2500, "premium": 5000 },
+      "stay_per_night": { "budget": 500, "mid": 1500, "premium": 4000 },
+      "food_per_day": { "budget": 300, "mid": 600, "premium": 1200 },
+      "places": [
+        { "id": "rish_rafting", "name": "White Water Rafting", "type": "adventure", "interest_tags": ["adventure", "nature"], "cost_level": "mid", "duration_hrs": 4, "time_slot": "morning", "description": "Thrilling Grade 3-4 rapids on the Ganga — one of India's best rafting experiences.", "cost_estimate": 1200 },
+        { "id": "rish_laxman", "name": "Laxman Jhula", "type": "heritage", "interest_tags": ["culture", "adventure"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "morning", "description": "Iconic 450-ft suspension bridge over the Ganga with temples on both banks.", "cost_estimate": 0 },
+        { "id": "rish_triveni", "name": "Triveni Ghat Evening Aarti", "type": "heritage", "interest_tags": ["culture", "religion"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "evening", "description": "Sacred confluence ghat with a grand aarti ceremony at sunset.", "cost_estimate": 0 },
+        { "id": "rish_yoga_session", "name": "Yoga & Meditation Session", "type": "wellness", "interest_tags": ["culture", "relaxation", "nature"], "cost_level": "budget", "duration_hrs": 2, "time_slot": "morning", "description": "Morning yoga at a Ganga-side ashram — reconnect with yourself.", "cost_estimate": 300 },
+        { "id": "rish_neelkanth", "name": "Neelkanth Mahadev Temple", "type": "heritage", "interest_tags": ["culture", "religion", "adventure"], "cost_level": "budget", "duration_hrs": 3, "time_slot": "morning", "description": "Ancient hilltop temple at 1675m where Shiva drank poison to save the world.", "cost_estimate": 0 },
+        { "id": "rish_cafe", "name": "60s Cafe", "type": "restaurant", "interest_tags": ["food"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Beatles-era rooftop cafe with Continental and Israeli food above the Ganga.", "cost_estimate": 300 },
+        { "id": "rish_bungee", "name": "Bungee Jumping", "type": "adventure", "interest_tags": ["adventure"], "cost_level": "premium", "duration_hrs": 2, "time_slot": "afternoon", "description": "India's highest fixed platform bungee at 83m — not for the faint-hearted!", "cost_estimate": 3500 },
+        { "id": "rish_tapovan", "name": "Tapovan Market", "type": "shopping", "interest_tags": ["shopping", "culture"], "cost_level": "budget", "duration_hrs": 1.5, "time_slot": "afternoon", "description": "Hippie market with crystals, Rudraksha beads, and spiritual items.", "cost_estimate": 400 }
+      ]
+    }
+  ]
+}
